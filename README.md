@@ -3,8 +3,9 @@
 Official bilingual website (English + Bengali) for **ODF Dock** by **Amar Soft**, available free on Microsoft Store (`9PPRP759P6GT`).
 
 - **Live Website:** https://directionsajib.github.io/odf-dock/
+- **ODF Dock Download:** https://directionsajib.github.io/odf-dock/download.html
 - **বাংলা সংস্করণ:** https://directionsajib.github.io/odf-dock/bn/
-- **Microsoft Store:** https://apps.microsoft.com/detail/9pprp759p6gt
+- **Microsoft Store (Official Download):** https://apps.microsoft.com/detail/9pprp759p6gt
 - **Privacy Policy:** https://directionsajib.github.io/odf-dock/privacy.html
 - **Support:** https://directionsajib.github.io/odf-dock/support.html
 
