@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://directionsajib.github.io/odf-dock/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://directionsajib.github.io/odf-dock/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://directionsajib.github.io/odf-dock/bn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://directionsajib.github.io/odf-dock/" />
+    <image:image>
+      <image:loc>https://directionsajib.github.io/odf-dock/assets/win21.png</image:loc>
+      <image:title>ODF Dock Windows PDF Editor Interface</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://directionsajib.github.io/odf-dock/assets/og-banner.png</image:loc>
+      <image:title>ODF Dock - Scan a page and make it editable</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://directionsajib.github.io/odf-dock/bn/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://directionsajib.github.io/odf-dock/" />
+    <xhtml:link rel="alternate" hreflang="bn" href="https://directionsajib.github.io/odf-dock/bn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://directionsajib.github.io/odf-dock/" />
+  </url>
+  <url>
+    <loc>https://directionsajib.github.io/odf-dock/support.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://directionsajib.github.io/odf-dock/privacy.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

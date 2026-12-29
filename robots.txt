@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://directionsajib.github.io/odf-dock/sitemap.xml
